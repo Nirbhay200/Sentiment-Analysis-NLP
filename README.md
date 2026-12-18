@@ -67,8 +67,10 @@ Enhance visualization of sentiment distribution
 Deploy as a simple web app using Flask/Streamlit
 
 Author
-Lakshya Jha
+## Author
 
-📧 Email: lakshya.jha@icloud.com
+**Nirbhay Kumar**
 
-🌐 GitHub: ljha-create
+📧 Email: [nirbhay9341@gmail.com](mailto:nirbhay9341@gmail.com)
+
+🌐 GitHub: [Nirbhay200](https://github.com/Nirbhay200)
